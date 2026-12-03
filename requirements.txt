@@ -1,0 +1,5 @@
+pandas
+numpy
+openpyxl
+python-calamine  # 선택: 엑셀을 몇 배 빨리 읽음. 설치가 안 되면 빼도 동작함
+matplotlib       # charts/ 그래프 스크립트에만 필요
