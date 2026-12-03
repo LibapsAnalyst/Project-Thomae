@@ -1,0 +1,16 @@
+# 원자료·캐시·리포트는 올리지 않는다
+_diag/
+*.pkl
+*.xlsx
+*.xls
+*.csv
+report*.md
+
+# 파이썬·편집기 부산물
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# 그래프 결과물
+*.png
